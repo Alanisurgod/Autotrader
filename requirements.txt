@@ -1,0 +1,10 @@
+pandas
+numpy
+pyyaml
+rich
+requests
+akshare
+fastapi
+uvicorn
+httpx
+plotly
